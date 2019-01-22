@@ -31,7 +31,7 @@ After sketch is running you can add edit following files to the SPIFF root
                 
    **name**:   Name of the service, will be used for home automation and Web methods. This is important to 
                     distinguish physical devices with the same type. For instance if you wired two Relays to ESP, both of 
-                    them will have service=_RelayController , but you can provide different names like Realy1 and Relay2 
+                    them will have service=_RelayController_ , but you can provide different names like Realy1 and Relay2 
                      to control them separatelly. ! Name must be unique in all scope of the service
 
    **enabled**: true or false, giving a false you can temporary disable a service
