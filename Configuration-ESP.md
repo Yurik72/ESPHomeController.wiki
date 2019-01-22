@@ -47,7 +47,8 @@ Ok, make it together.
 
 *  using only Time controller:
 `[{"service":"TimeController","name":"Time","enabled":true,"interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"}]`
-where
+
+where> 
         _**timeoffs**_   offset in sec for your time zone
         _**dayloffs**_   day light offset for your time zone
         _**server**_     ntp server used
@@ -55,6 +56,7 @@ where
 *  using only LDR controller:
 
 `[{"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}]`
+
 where
         _**pin**_      is GPIO number wired to LDR (must be supported for digital read) for instance A0
 
