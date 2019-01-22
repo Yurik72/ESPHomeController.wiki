@@ -3,6 +3,8 @@
 After sketch is running you can add edit following files to the SPIFF root
 
 1. _config.json_   keeps information host name and mqtt connection.
+
+
       `{
             "localhost":"HomeCtl",
              "mqtt_host":"mqtt",
