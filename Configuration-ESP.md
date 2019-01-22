@@ -23,11 +23,11 @@ After sketch is running you can add edit following files to the SPIFF root
 
 
    **service**:  name of the service( C++ class name). At this moment availbale:
-                       _RelayController _  :controlling Relay state
-                       _RGBStripController _  :controlling RGB strip (WS2811/2812 ) 
-                       _LDRController _  :controlling measuring of LDR or any 
-                       _TimeController _  :controlling measuring of time, 
-                                           can be used for automation together with triggers
+                       _RelayController_     :controlling Relay state
+                       _RGBStripController_  :controlling RGB strip (WS2811/2812 ) 
+                       _LDRController_       :controlling measuring of LDR or any 
+                       _TimeController_      :controlling measuring of time, 
+                                              can be used for automation together with triggers
                 
    **name**:   Name of the service, will be used for home automation and Web methods. This is important to 
                     distinguish physical devices with the same type. For instance if you wired two Relays to ESP, both of 
