@@ -7,10 +7,15 @@ After sketch is running you can add edit following files to the SPIFF root
 
       `{
             "localhost":"HomeCtl",
+
              "mqtt_host":"mqtt",
+
              "mqtt_port":"1883",
+
              "mqtt_user":"usr",
+
              "mqtt_pass":"pwd"
+
          }`
 
 
