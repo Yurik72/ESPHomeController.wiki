@@ -16,8 +16,6 @@ After sketch is running you can add edit following files to the SPIFF root
 
 2.  _services.json_  keeps inforamtion about services runned on the ESP
   That is json array which contains list object, each service has general properties
-
-
         service: -> name of the service( C++ class name). At this moment availbale:
                        _RelayController _  :controlling Relay state
                        _RGBStripController _  :controlling RGB strip (WS2811/2812 ) 
