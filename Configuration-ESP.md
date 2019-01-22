@@ -35,6 +35,7 @@ After sketch is running you can add edit following files to the SPIFF root
                      to control them separatelly. ! Name must be unique in all scope of the service
 
    **enabled**: true or false, giving a false you can temporary disable a service
+
    **interval**: number of millisec on the loop. For instance to measure LDR value 
                   is not required every ESP loop. 1 sec is more than enought and this brings better total perfomance
             
@@ -72,10 +73,10 @@ where
 
 And make that all together :
 
- `[
-     {"service":"RelayController","name":"Relay","enabled":true,"interval":100,"pin":5},
-     {"service":"TimeController","name":"Time","enabled":true,
-     "interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"},
-     {"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8}, 
-     {"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}
+ `    [
+         {"service":"RelayController","name":"Relay","enabled":true,"interval":100,"pin":5},
+         {"service":"TimeController","name":"Time","enabled":true,
+         "interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"},
+         {"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8}, 
+         {"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}
  ]`
