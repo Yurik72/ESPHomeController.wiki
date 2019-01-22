@@ -41,12 +41,13 @@ Ok, make it together.
  *  using only RGB strip controller:
 
 `[{"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8}]`
-            
+ where            
           _**pin**_      is GPIO number wired to RGB control pin
           _**numleds**_  number of physical leds on RGB
 
 *  using only Time controller:
 `[{"service":"TimeController","name":"Time","enabled":true,"interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"}]`
+where
         _**timeoffs       **_offset in sec for your time zone
         _**dayloffs       **_day light offset for your time zone
         _**server         **_ntp server used
@@ -54,7 +55,7 @@ Ok, make it together.
 *  using only LDR controller:
 
 `[{"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}]`
-
+where
         _**pin**_      is GPIO number wired to LDR (must be supported for digital read) for instance A0
 
 
