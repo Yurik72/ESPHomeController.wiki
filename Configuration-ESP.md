@@ -53,11 +53,15 @@ Ok, make it together.
 
 *  using only LDR controller:
 
-_**[{"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}]**_
+`[{"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}]`
 
         _**pin**_      is GPIO number wired to LDR (must be supported for digital read) for instance A0
 
 
 And make that all together :
 
-`[{"service":"RelayController","name":"Relay","enabled":true,"interval":100,"pin":5},{"service":"TimeController","name":"Time","enabled":true,"interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"},{"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8},{"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}]`
+`[
+{"service":"RelayController","name":"Relay","enabled":true,"interval":100,"pin":5},
+{"service":"TimeController","name":"Time","enabled":true,"interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"},
+{"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8},{"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}
+]`
