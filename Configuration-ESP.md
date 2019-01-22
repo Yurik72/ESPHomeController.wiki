@@ -48,9 +48,9 @@ Ok, make it together.
 *  using only Time controller:
 `[{"service":"TimeController","name":"Time","enabled":true,"interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"}]`
 where
-        _**timeoffs       **_offset in sec for your time zone
-        _**dayloffs       **_day light offset for your time zone
-        _**server         **_ntp server used
+        _**timeoffs**_   offset in sec for your time zone
+        _**dayloffs**_   day light offset for your time zone
+        _**server**_     ntp server used
 
 *  using only LDR controller:
 
