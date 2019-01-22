@@ -11,8 +11,8 @@ After sketch is running you can add edit following files to the SPIFF root
       "mqtt_user":"usr",
       "mqtt_pass":"pwd"
 }`
-seems names are clear and nothing to explain
-2. services.json  keeps inforamtion about services runned on the ESP
+seems names are clear and nothing to explain.
+2.  _services.json_  keeps inforamtion about services runned on the ESP
   That is json array which contains list object, each service has general properties
  
 
