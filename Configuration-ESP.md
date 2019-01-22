@@ -12,6 +12,9 @@ After sketch is running you can add edit following files to the SPIFF root
              "mqtt_user":"usr",
              "mqtt_pass":"pwd"
          }`
+
+
+
  seems names are clear and nothing to explain
 
 
