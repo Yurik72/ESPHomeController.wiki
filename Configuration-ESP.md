@@ -4,19 +4,19 @@ After sketch is running you can add edit following files to the SPIFF root
 
 1. _config.json_   keeps information host name and mqtt connection.
       
-`{
+ `{
      "localhost":"HomeCtl",
       "mqtt_host":"mqtt",
       "mqtt_port":"1883",
       "mqtt_user":"usr",
       "mqtt_pass":"pwd"
-}`
-seems names are clear and nothing to explain;
+ }`
+ seems names are clear and nothing to explain
 
 
 2.  _services.json_  keeps inforamtion about services runned on the ESP
   That is json array which contains list object, each service has general properties
- 
+
 
         service: -> name of the service( C++ class name). At this moment availbale:
                        _RelayController _  :controlling Relay state
@@ -64,10 +64,10 @@ where
 
 And make that all together :
 
-`[
+ `[
      {"service":"RelayController","name":"Relay","enabled":true,"interval":100,"pin":5},
      {"service":"TimeController","name":"Time","enabled":true,
      "interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"},
      {"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8}, 
      {"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}
-]`
+ ]`
