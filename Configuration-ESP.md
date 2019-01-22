@@ -1,6 +1,6 @@
 **ESP configuration**
 
-After sketch is running you can add edit following files to the SPIFF root
+After sketch is running you can/add edit following files to/in the SPIFF root
 
 1. _config.json_   keeps information host name and mqtt connection.
 
