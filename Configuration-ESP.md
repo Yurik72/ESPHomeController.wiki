@@ -11,7 +11,7 @@ After sketch is running you can add edit following files to the SPIFF root
       "mqtt_user":"usr",
       "mqtt_pass":"pwd"
 }`
-seems names are clear and nothing to explain.
+seems names are clear and nothing to explain;
 
 
 2.  _services.json_  keeps inforamtion about services runned on the ESP
@@ -58,5 +58,6 @@ _**[{"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin"
         _**pin**_      is GPIO number wired to LDR (must be supported for digital read) for instance A0
 
 
-And make that all together 
-_**[{"service":"RelayController","name":"Relay","enabled":true,"interval":100,"pin":5},{"service":"TimeController","name":"Time","enabled":true,"interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"},{"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8},{"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}]**_
+And make that all together :
+
+`[{"service":"RelayController","name":"Relay","enabled":true,"interval":100,"pin":5},{"service":"TimeController","name":"Time","enabled":true,"interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"},{"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8},{"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}]`
