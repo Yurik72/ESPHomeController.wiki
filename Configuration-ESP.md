@@ -18,20 +18,20 @@ After sketch is running you can add edit following files to the SPIFF root
    That is json array which contains list object, each service has general properties
 
 
-   service:  name of the service( C++ class name). At this moment availbale:
+   **service**:  name of the service( C++ class name). At this moment availbale:
                        _RelayController _  :controlling Relay state
                        _RGBStripController _  :controlling RGB strip (WS2811/2812 ) 
                        _LDRController _  :controlling measuring of LDR or any 
                        _TimeController _  :controlling measuring of time, 
                                            can be used for automation together with triggers
                 
-   name:   Name of the service, will be used for home automation and Web methods. This is important to 
+   **name**:   Name of the service, will be used for home automation and Web methods. This is important to 
                     distinguish physical devices with the same type. For instance if you wired two Relays to ESP, both of 
                     them will have service=_RelayController , but you can provide different names like Realy1 and Relay2 
                      to control them separatelly. ! Name must be unique in all scope of the service
 
-   enabled: true or false, giving a false you can temporary disable a service
-   interval: number of millisec on the loop. For instance to measure LDR value 
+   **enabled**: true or false, giving a false you can temporary disable a service
+   **interval**: number of millisec on the loop. For instance to measure LDR value 
                   is not required every ESP loop. 1 sec is more than enought and this brings better total perfomance
             
 other element is depends on service type;
