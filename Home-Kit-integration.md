@@ -72,3 +72,14 @@ Outgoing
       <your_host_esp_name>/out/RGBStrip/Saturation     | payload= value of saturation
 
 see [RGBStrip Config homekit2mqtt](https://github.com/Yurik72/ESPHomeController/wiki/RGBStrip-Config-homekit2mqtt)
+
+
+***
+
+ *LDRController*
+
+Has only outgoing message allows to measure lightness and display on your Home App
+
+<your_host_esp_name>/out/LDR/Status
+
+see example [LDR Config homekit2mqtt](https://github.com/Yurik72/ESPHomeController/wiki/LDR-Config-homekit2mqtt)
