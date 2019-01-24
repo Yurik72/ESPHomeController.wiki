@@ -71,4 +71,4 @@ Outgoing
 
       <your_host_esp_name>/out/RGBStrip/Saturation     | payload= value of saturation
 
-
+see [RGBStrip Config homekit2mqtt](https://github.com/Yurik72/ESPHomeController/wiki/RGBStrip-Config-homekit2mqtt)
