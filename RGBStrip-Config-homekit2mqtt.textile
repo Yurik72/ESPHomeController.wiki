@@ -1,0 +1,36 @@
+"RGBStrip": {
+    "name": "RGBStrip",
+    "manufacturer": "hue2mqtt - Hue",
+    "model": "color light",
+    "services": [
+      {
+        "name": "RGBStrip",
+        "service": "Lightbulb",
+        "topic": {
+          "setOn": "HomeController/in/RGBStrip/Set",
+          "setBrightness": "HomeController/in/RGBStrip/Brightness",
+          "setHue": "HomeController/in/RGBStrip/hue",
+          "setSaturation": "HomeController/in/RGBStrip/Saturation",
+          "statusOn": "HomeController/out/RGBStrip/Status",
+          "statusBrightness": "HomeController/out/RGBStrip/Brightness",
+          "statusHue": "HomeController/out/RGBStrip/Hue",
+          "statusSaturation": "HomeController/out/RGBStrip/Saturation"
+        },
+        "payload": {
+          "onTrue": 254,
+          "onFalse": 0,
+          "brightnessFactor": 2.54,
+          "hueFactor": 181.327,
+          "saturationFactor": 2.54
+        },
+        "config": {},
+        "props": {},
+        "json": {}
+      }
+    ],
+    "topicIdentify": "HomeController/in/RGBStrip",
+    "payloadIdentify": "select",
+    "id": "RGBStrip",
+    "payload": {},
+    "config": {}
+  }
