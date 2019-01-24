@@ -35,12 +35,40 @@ Current sketch uses following values
    **RelayController**
 
 Incoming 
-      <your_host_esp_name>/out/Relay/Set     | payload= 0 -> off, 1-> 0n
+      <your_host_esp_name>/in/Relay/Set     | payload= 0 -> off, 1-> 0n
 
 Outgoing 
       <your_host_esp_name>/out/Relay/Status  | payload= 0 -> off, 1-> 0n
 *where _Relay_  is your service/device name
 
 To setup this in your bridge (homekit2mqtt) you need to add following section into homekit2mqtt config file
+see [Relay Config homekit2mqtt](https://github.com/Yurik72/ESPHomeController/wiki/Relay-Config-homekit2mqtt)
+
+
+
+***
+
+ **RGBStripController**
+
+Incoming 
+
+      <your_host_esp_name>/in/RGBStrip/Set            | payload= 0 -> off, 1-> 0n
+
+      <your_host_esp_name>/in/RGBStrip/Brightness     | payload= value of brigthness
+
+      <your_host_esp_name>/in/RGBStrip/Hue            | payload= value of hue
+
+      <your_host_esp_name>/in/RGBStrip/Saturation     | payload= value of saturation
+
+
+Outgoing 
+
+      <your_host_esp_name>/out/RGBStrip/Status         | payload= 0 -> off, 1-> 0n
+
+      <your_host_esp_name>/out/RGBStrip/Brightness     | payload= value of brigthness
+
+      <your_host_esp_name>/out/RGBStrip/Hue            | payload= value of hue
+
+      <your_host_esp_name>/out/RGBStrip/Saturation     | payload= value of saturation
 
 
