@@ -1,0 +1,37 @@
+"LightSensor": {
+    "id": "LightSensor",
+    "name": "LightSensor",
+    "category": 10,
+    "payloadIdentify": "",
+    "services": [
+      {
+        "name": "LightSensor",
+        "service": "LightSensor",
+        "topic": {
+          "statusAmbientLightLevel": "HomeController/out/LRR/Status",
+          "statusLowBattery": "",
+          "statusTampered": "",
+          "statusActive": "",
+          "statusFault": ""
+        },
+        "json": {
+          "statusAmbientLightLevel": "",
+          "statusLowBattery": "",
+          "statusTampered": "",
+          "statusActive": "",
+          "statusFault": ""
+        },
+        "payload": {
+          "ambientLightLevelFactor": 100,
+          "invertLowBattery": false,
+          "invertTampered": false,
+          "invertActive": false,
+          "invertFault": false
+        },
+        "config": {},
+        "props": {}
+      }
+    ],
+    "payload": {},
+    "config": {}
+  },
