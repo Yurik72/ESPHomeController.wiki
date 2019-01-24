@@ -1,0 +1,45 @@
+"HomeController/Relay": {
+    "id": "Relay",
+    "name": "Relay",
+    "category": 5,
+    "payloadIdentify": "",
+    "services": [
+      {
+        "name": "rgbrelay",
+        "service": "Lightbulb",
+        "topic": {
+          "setOn": "HomeController/in/Relay/Set",
+          "statusOn": "HomeController/out/Relay/Status",
+          "setBrightness": "",
+          "statusBrightness": "",
+          "setHue": "",
+          "statusHue": "",
+          "setSaturation": "",
+          "statusSaturation": "",
+          "setColorTemperature": "",
+          "statusColorTemperature": "",
+          "statusRGB": "",
+          "setRGB": ""
+        },
+        "json": {
+          "statusOn": "",
+          "statusBrightness": "",
+          "statusHue": "",
+          "statusSaturation": "",
+          "statusColorTemperature": "",
+          "statusRGB": ""
+        },
+        "payload": {
+          "onTrue": 1,
+          "onFalse": 0,
+          "brightnessFactor": null,
+          "hueFactor": null,
+          "saturationFactor": null
+        },
+        "config": {},
+        "props": {}
+      }
+    ],
+    "payload": {},
+    "config": {}
+  },
