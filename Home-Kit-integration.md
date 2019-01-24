@@ -39,6 +39,7 @@ Incoming
 
 Outgoing 
       <your_host_esp_name>/out/Relay/Status  | payload= 0 -> off, 1-> 0n
+
 *where _Relay_  is your service/device name
 
 To setup this in your bridge (homekit2mqtt) you need to add following section into homekit2mqtt config file
@@ -76,7 +77,7 @@ see [RGBStrip Config homekit2mqtt](https://github.com/Yurik72/ESPHomeController/
 
 ***
 
- *LDRController*
+ **LDRController**
 
 Has only outgoing message allows to measure lightness and display on your Home App
 
