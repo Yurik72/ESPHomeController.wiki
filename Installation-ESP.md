@@ -5,8 +5,11 @@
     * Using [MS Visual Studio plugin - Visual micro](https://marketplace.visualstudio.com/items?itemName=VisualMicro.ArduinoIDEforVisualStudio)
 
 Expanation how to compile and upload at this moment out of scope. "Google" can help to find that.
-Sketch is contains #if defined section for both board ESP8266/ESP32 and will be compiled without error by both option above
+Sketch is contains #if defined section for both board ESP8266/ESP32 and will be compiled without error by both option above..
+
 3. Before compilation you can adjust some defines in the config.h file:
+
+***
 
      #define ENABLE_HOMEBRIDGE    //if defined will communicate to MQTT Home bdridge`
 
