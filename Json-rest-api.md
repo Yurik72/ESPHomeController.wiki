@@ -22,6 +22,7 @@ Additionally each service configured provide each own methods
 Full URL is defined by following rules
 
 **<your_esp_host_name>/<ServiceName>/get_state**
+
 **<your_esp_host_name>/<ServiceName>/set_state**
 
 Both of this methods returns/accepted JSON, contains state of the service.
