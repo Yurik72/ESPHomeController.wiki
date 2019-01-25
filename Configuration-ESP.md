@@ -55,18 +55,23 @@ other element is depends on service type;
 Ok, step by step service configuration.
 
  *  using only relay controller:
-`[{"service":"RelayController","name":"Relay","enabled":true,"interval":100,"pin":5}]`
+
+     [{"service":"RelayController","name":"Relay","enabled":true,"interval":100,"pin":5}]
 
  where _**pin **_is GPIO number wired to Relay
  *  using only RGB strip controller:
 
-`[{"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8}]`
+     [{"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8}]
+
  where            
           _**pin**_      is GPIO number wired to RGB control pin
           _**numleds**_  number of physical leds on RGB
 
 *  using only Time controller:
-`[{"service":"TimeController","name":"Time","enabled":true,"interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"}]`
+
+           [{"service":"TimeController","name":"Time","enabled":true,
+
+           "interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"}]
 
 where 
         _**timeoffs**_   offset in sec for your time zone
@@ -83,10 +88,16 @@ where
 
 And make that all together :
 
- `    [
+    [
+
          {"service":"RelayController","name":"Relay","enabled":true,"interval":100,"pin":5},
+
          {"service":"TimeController","name":"Time","enabled":true,
+
          "interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"},
+
          {"service":"RGBStripController","name":"RGBStrip","enabled":true,"interval":1,"pin":23,"numleds":8}, 
+
          {"service":"LDRController","name":"LDR","enabled":true,"interval":1000,"pin":0}
- ]`
+
+   ]
