@@ -20,6 +20,7 @@ Additionally each service configured provide each own methods
 2.  HTTP POST **set_state**    set new state
 
 Full URL is defined by following rules
+
 **<your_esp_host_name>/<ServiceName>/get_state**
 **<your_esp_host_name>/<ServiceName>/set_state**
 
