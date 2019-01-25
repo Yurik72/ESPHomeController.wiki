@@ -14,6 +14,9 @@ returns JSON with generic data about sketch, as example
       "hostname":"HomeController"
     }
 
+**<your_esp_host_name>/browse**
+
+switch to file browser mode, returns filebrowse.html, which must be present in the root
 
 Additionally each service configured provide each own methods
 1.  HTTP GET **get_state**     returns current state
