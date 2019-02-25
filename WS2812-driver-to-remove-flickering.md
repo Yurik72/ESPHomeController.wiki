@@ -38,13 +38,13 @@ Generally only few changes required as example simple sketch will looks
 
 `}`
 
-`/// and traditionally loop`
+    /// and traditionally loop`
 
-`void loop(){`
+    void loop(){
 
-    `pstrip->service();`
+    pstrip->service();
 
-    `}`
+    }
 
 
 
