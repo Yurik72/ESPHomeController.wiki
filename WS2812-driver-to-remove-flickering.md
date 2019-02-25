@@ -26,7 +26,7 @@ Generally only few changes required as example simple sketch will looks
     LedInterruptDriver<NS(250), NS(625), NS(375)> ws2812driver;  // define driver here ! important for memory allocation
                                                              // timing defined for 2812 chip
 
-    WS2812FX* pstrip;    // ws2812fx object, i did this 
+    WS2812FX* pstrip;    // ws2812fx object, i did this as pointer, but this is not importnat
 
     void setup(){
 
