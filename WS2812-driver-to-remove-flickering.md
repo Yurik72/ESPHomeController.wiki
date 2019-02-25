@@ -21,24 +21,24 @@ During that i decided to remove template reference to the PIN and number of leds
 The usage it's very simple and i need to put additional couple of code lines in my code 
 Generally only few changes required as example simple sketch will looks
 
-`#include "WS2812Driver.h"   //include header`
+    #include "WS2812Driver.h"   //include header`
 
-`LedInterruptDriver<NS(250), NS(625), NS(375)> ws2812driver;  // define driver here ! important for memory allocation`
-                                                             `// timing defined for 2812 chip`
+    LedInterruptDriver<NS(250), NS(625), NS(375)> ws2812driver;  // define driver here ! important for memory allocation
+                                                             // timing defined for 2812 chip
 
-`WS2812FX* pstrip;    // ws2812fx object, i did this `
+    WS2812FX* pstrip;    // ws2812fx object, i did this 
 
-`void setup(){`
+    void setup(){
 
-`pstrip=new  WS2812FX(numleds, pin, NEO_GRB + NEO_KHZ800);`
+    pstrip=new  WS2812FX(numleds, pin, NEO_GRB + NEO_KHZ800);
 
-`ws2812driver.init(pstrip);`
+    ws2812driver.init(pstrip);
 
-`pstrip->setCustomShow([] () {ws2812driver.customShow();});`
+    pstrip->setCustomShow([] () {ws2812driver.customShow();});
 
-`}`
+    }
 
-    /// and traditionally loop`
+    /// and traditionally loop
 
     void loop(){
 
