@@ -86,7 +86,7 @@ this allows for externals properly setup  wxmode on the state
     {"isReceive":false,"isSend":false,"rftoken":0,"rfprotocol":0,"rfdatalen":0,"rfdelay":0,"timetick":0}
 
 Additionally this controller has 
-**<your_esp_host_name>/ <ServiceName> /get_data**
+**<your_esp_host_name>//<ServiceName>/get_data**
 
     [{"name":"gate_2","token":0,"len":0,"protocol":0,"pulse":0}]
 
