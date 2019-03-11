@@ -79,15 +79,15 @@ this allows for externals properly setup  wxmode on the state
 
 **RelayDimController state**  
 
-{"isOn":true,"brightness":150,"isLdr":false,"ldrValue":0}
+    {"isOn":true,"brightness":150,"isLdr":false,"ldrValue":0}
 
 **RFController state**  
 
-{"isReceive":false,"isSend":false,"rftoken":0,"rfprotocol":0,"rfdatalen":0,"rfdelay":0,"timetick":0}
+    {"isReceive":false,"isSend":false,"rftoken":0,"rfprotocol":0,"rfdatalen":0,"rfdelay":0,"timetick":0}
 
 Additionally this controller has 
 **<your_esp_host_name>/<ServiceName>/get_data**
 
-[{"name":"gate_2","token":0,"len":0,"protocol":0,"pulse":0}]
+    [{"name":"gate_2","token":0,"len":0,"protocol":0,"pulse":0}]
 
 which returns database of saved RF signals and their parameters
