@@ -38,6 +38,11 @@ After sketch is running you can/add edit following files to/in the SPIFF root
 
  _TimeController_      :controlling measuring of time, 
                                               can be used for automation together with triggers
+
+ _RelayDimController_  :controlling dimmamble led via PWM, the same as relay controller but additionally you can setup
+                              a brightness, as well  dependency from LDR, if attached
+
+ _RFController_        : controlling RF433 hardware to sent/receive RF 433 signal
                 
    **name**:   Name of the service, will be used for home automation and Web methods. This is important to 
                     distinguish physical devices with the same type. For instance if you wired two Relays to ESP, both of 
@@ -86,7 +91,20 @@ where
         _**pin**_      is GPIO number wired to LDR (must be supported for digital read) for instance A0
 
 
-And make that all together :
+*  using only RelayDimController
+
+      '[{"service":"RelayDimController","name":"RelayDim","enabled":true,"interval":50,"pin":22}]'
+
+*  using only RFController
+
+      '[{"service":"RFController","name":"RF","enabled":true,"interval":2,"pin":2,"pinsend":13}]'
+
+       where
+        _**pin**_          is GPIO number wired to RF receiver
+        _**pinsend**_      is GPIO number wired to RF sender
+
+
+And make that all together (not all services, but you can add any from example) :
 
     [
 
