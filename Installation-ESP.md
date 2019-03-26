@@ -35,6 +35,15 @@ Sketch is contains #if defined section for both board ESP8266/ESP32 and will be 
      //#define TIMECONTROLLER_DEBUG  //debug timecontroller output enable
      //#define LDRCONTROLLER_DEBUG  //debug timecontroller output enable
 
+ The following section as well *important*
+     //DISABLE /ENABLE services Section
+
+    #define RF_SNIFFER
+    //#define RGB
+
+this allows during  the compilation time to disable/enable some services. This happens due to the memory "iram" section limits on the ESP8266. If you enable all services on ESP8266 section iram will not fit. There are a few explanation on the internet and mainly iram section eated by table of virtual function, which are heavely used.
+Any how the availbale service is enought to build a rich function  device. Disadvantage only you need flash different sketch if you want to change device behaviour, but not only change configuration. ESP32 (at least at this project) doesn't has limits and can contains all services at this moment
+
 4. Upload a scketch into your chip
 5. Upload an initial data into SPIFS. That can be done by both tools mentioned above. Hovewer most importnat is to upload filebrowse.html. After that you can upload and change/delete any file on your SPIF file system
 6. Power and start your ESP chip. Initially captive portal will appear and what you need, just to setup a connection to your home WIFI. As well you can define other option:
