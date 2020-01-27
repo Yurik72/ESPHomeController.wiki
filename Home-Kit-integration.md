@@ -1,7 +1,16 @@
-The integration into Home Kit/Home Bridge is  enabled by default.
- You could enable/disable the functionality by (un-)commenting the "#define ENABLE_HOMEBRIDGE " in "config.h". 
+There are two way of integration 
 
-To use this functions first you need to have ready bridge installed. In my case I have used:
+1. Native integration with Apple Home  by usage library [ESPHap](https://github.com/Yurik72/ESPHap), this is only supports ESP32 platrofm
+2. Integration by MQTT usage
+
+Native integration desciption can be found on description of ESPHap library
+ 
+To switch which kind of integration will be used there are two defines in "config.h". 
+#define ENABLE_HOMEBRIDGE  enables integration with MQTT
+#define ENABLE_NATIVE_HAP  enqables native integration with Apple Home Kit
+
+For integration with MQTT usage
+you need to have ready bridge installed. In my case I have used:
  
 * [Mosquitto](https://mosquitto.org/)
 *   **Homekit2MQTT**
