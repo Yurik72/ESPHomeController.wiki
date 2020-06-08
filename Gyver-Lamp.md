@@ -5,11 +5,13 @@
 
 И так пред история, увлекся собственным умным домом и в какой то момент понял что невозможно поддерживать версии более 5 устройств, там улучшил там осталось, там протестировал, там нет. И в итоге написал по моему мнению универсальную прошивку, которая покрыла все мой весь умный дом начиная от простых светильников и розеток и заканчивая погодными станциями и различными RF бриджами. 
 Вот хорошо описанные примеры
+
 [Лампа](https://www.instructables.com/id/Bed-Room-Lamp-Ws2812/)
 
 [Погодная станция](https://www.instructables.com/id/ESP32-Weather-Station-Solar-Powered/)
 
 [еще одна лампа с термометром](https://www.instructables.com/id/Accu-Multicololred-LED-Lamp-With-Weather/)
+
 Как написано на главной странице прошивка поддерживает след. устройства (на момент написания)
 
 - обычные свитчи/реле
@@ -54,9 +56,11 @@
 След центральный файл services.json, содержит список и характеристики подключенных устройств .
 Это массив след. вида
   ```c
-{"service":"TimeController","name":"Time","enabled":true,"interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"},
+[{"service":"TimeController","name":"Time","enabled":true,"interval":1000,"timeoffs":7200,"dayloffs":3600,"server":"pool.ntp.org"},
 {"enabled":true,"interval":1,"pin":23,"numleds":256,"service":"RGBStripController","name":"RGBStrip","issmooth":false,"manualtime":6000,"ismatrix":true,"matrixwidth":16,"matrixtype":8},
+{"enabled":true,"interval":1,"pin":"","service":"ButtonController","name":"Button","defstate":false,"pins":[16]},
 {"enabled":"true","interval":"10","pin":36,"service":"LDRController","name":"LDR"}
+]
 ```
 
 - service: базовый элемент который собственно и определяет тип устройства
@@ -86,7 +90,7 @@ pin: номер пина к которому подключено утсройс
 
 Вот пример триггера:
   ```c
-[{"type":"TimeToRGBStrip","source":"Time","destination":"RGBStrip","value":[{"isOn":false,"isLdr":false,"time":2300,"bg":1,"color":3432432,"fadetm":1000,"wxmode":-1}]}]
+[{"type":"TimeToRGBStrip","source":"Time","destination":"RGBStrip","value":[{"isOn":false,"isLdr":false,"time":2300,"bg":1,"color":3432432,"fadetm":1000,"wxmode":-1}]},{"type":"ButtonToRgbStripMode","source":"Button","destination":"RGBStrip","modes":[0,56,58],"idx":0}]
 ```
 
 - type: тип триггера из имеющихся
@@ -105,6 +109,12 @@ pin: номер пина к которому подключено утсройс
 
 Ну отдельное упоминание "time":2300 , могут быть простые значение ЧЧММ, т.е. каждый день в заданное время что то происходит, а может быть [cron expression](https://ru.wikipedia.org/wiki/Cron), тут уж можно развернуться и по месяцам и по дням недели.
 "fadetm":1000   плавность в миллисекундах перехода от текущего значения в заданное, т.е. например плавное повышение яркости
+
+Ну и конечно, если вы используете нативный Apple Home Kit. он дабавляет возможностью определения сценариев с помощью внутренних средств, как пример из интересных  плюшек включение по закату солнца....
+
+
+Как пример выше, еще один триггер  ButtonToRgbStripMode. Он реагирует на нажатии кнопки и переключает режимы лампы между
+0,56,58. Собственно 0 выключено, 58  режим огня. Ну или определяйте сами
 
 Итак все что остаеться сделать это собрать из кубиков готовое устройство
 
